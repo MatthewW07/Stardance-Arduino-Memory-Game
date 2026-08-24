@@ -1,0 +1,8 @@
+Part,Quantity,Notes
+Arduino Uno,1,Main controller for the project
+Solderless breadboard,1,Basic breadboard; use one with comparable size
+6mm pushbutton,4,Pushbuttons; with colors: red green blue yellow
+LED,4,Preferable have colors: red green blue yellow to match buttons
+Resister,4,220 Ohm resisters for LED's
+Resister,4,10k Ohm pullup resisters
+Jumper Wires,23,Wiring...
